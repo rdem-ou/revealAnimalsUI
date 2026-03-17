@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Reveal Animal UI</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>  
+        <div id="grid-container" class="note">
+            <div>Welcome to the Interactive Reveal What’s that Animal UI</div>
+            <div>Click on the buttons below to reveal the animal images</div>
+        </div>
+        <div id="flex-container" class="animals">
+            <figure class="hidden" id="cat">
+                <img src="tabby-cat.jpg" alt="A tabby cat">
+                <button onclick="hideCat()" class="hide" id="hide-cat">Hide Result</button>
+            </figure>
+            <figure class="hidden" id="dog">
+                <img src="dog.jpg" alt="A dog">
+                <button onclick="hideDog()" class="hide" id="hide-dog">Hide Result</button>
+            </figure>
+            <figure class="hidden" id="cow">
+                <img src="cow.jpg" alt="A cow">
+                <button onclick="hideCow()" class="hide" id="hide-cow">Hide Result</button>
+            </figure>
+        </div>
+        <div id="button-container">
+            <button onclick="revealCat()" class="reveal" id="reveal-cat">Reveal a CAT</button>
+            <button onclick="revealDog()" class="reveal" id="reveal-dog">Reveal a DOG</button>
+            <button onclick="revealCow()" class="reveal" id="reveal-cow">Reveal a COW</button>
+        </div>
+        <p>
+            <button onclick="hideAll()" class="hide" id="hide-all">Reset Zoo</button>
+        </p>
+        <div>
+            <p>Number of Animals Revealed:</p>
+            <p id="amount">0</p>
+        </div>
+        <script src="zoo.js"></script>
+    </body>
+</html>

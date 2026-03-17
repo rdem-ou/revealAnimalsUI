@@ -1,0 +1,56 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#grid-container.note{
+    display : grid;
+    grid-template-columns: auto;
+}
+
+.note > div{
+   text-align: center;
+   border: 2px solid orange;
+    font-size: 24px;
+    padding : 20px;
+    margin: 5px;
+}
+
+/*Containers for the images and hide buttons*/
+#flex-container.animals{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+
+figure{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 30%;
+}
+
+/*Toggleable class to show/hide the images*/
+.hidden{
+    visibility: hidden;
+}
+
+
+#button-container{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+button{
+    font-size: larger;
+    border: 2px solid orange;
+}
+
+button.hide{
+    background-color: lightskyblue;
+    color: white;
+}
+
+.toggled{
+    background-color: lightgreen;
+    border-radius: 10px;
+}
